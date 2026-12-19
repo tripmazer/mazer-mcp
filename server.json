@@ -3,13 +3,32 @@
   "name": "com.tripmazer/mazer",
   "title": "Mazer by TripMazer",
   "description": "Travel jobs for AI agents: trip reels, flights watched until they land, check-ins and trip docs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://tripmazer.com/developers",
+  "repository": {
+    "url": "https://github.com/tripmazer/mazer-mcp",
+    "source": "github"
+  },
   "icons": [
-    { "src": "https://tripmazer.com/icons/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
-    { "src": "https://tripmazer.com/tripmazer-icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+    {
+      "src": "https://tripmazer.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://tripmazer.com/tripmazer-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.tripmazer.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tripmazer.com/mcp"
+    }
   ]
 }
